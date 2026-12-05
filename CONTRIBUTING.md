@@ -7,10 +7,10 @@ Python 3.11 or newer.
 ```bash
 python3.11 -m venv .venv
 .venv/bin/python -m pip install -e .
-.venv/bin/python -m unittest discover
+.venv/bin/python -m unittest discover -s tests
 ```
 
-CI runs the same install and `python -m unittest discover`.
+CI runs the same install and `python -m unittest discover -s tests`.
 
 ## Expectations
 
