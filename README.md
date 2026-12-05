@@ -83,7 +83,7 @@ This repository ships a minimal, usable extraction implementation. It can grow w
 ## Verify
 
 ```bash
-python -m unittest discover
+python -m unittest discover -s tests
 ```
 
 CI runs this on every pull request. The tests cover the extractor and the CLI (`tests/test_extractor.py`, `tests/test_cli.py`).
