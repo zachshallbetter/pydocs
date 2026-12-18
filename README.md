@@ -27,7 +27,8 @@ It normalizes Python-authored associations into the shared `AssociationNode` tra
 
 ```bash
 python3.11 -m venv .venv
-.venv/bin/python -m pip install -e .
+. .venv/bin/activate
+python -m pip install -e .
 python -m pydocs extract path/to/file.py
 ```
 
