@@ -1,0 +1,10 @@
+{
+  "id": "extraction-flow",
+  "title": "How PYDocs extracts documentation associations",
+  "extractor": {
+    "command": ["python3", ".github/projections/extraction-flow/extract.py"],
+    "sources": [".github/projections/extraction-flow/extract.py"]
+  },
+  "renderer": "dag",
+  "presentation": {"rendererOptions": {"colorBy": "kind"}}
+}

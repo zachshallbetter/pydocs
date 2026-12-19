@@ -1,8 +1,9 @@
 # PYDocs
 
-PYDocs is a Python-side metadata contract for deterministic documentation extraction.
+**Extract documentation associations from Python source without importing it.** PYDocs turns annotations into the shared `AssociationNode` format used by language-aware editors and telemetry workers.
 
-It normalizes Python-authored associations into the shared `AssociationNode` transport shape used by language-aware editors and telemetry workers.
+[![CI](https://github.com/zachshallbetter/pydocs/actions/workflows/ci.yml/badge.svg)](https://github.com/zachshallbetter/pydocs/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 ## What This Project Is
 
@@ -22,6 +23,14 @@ It normalizes Python-authored associations into the shared `AssociationNode` tra
 2. The extraction worker resolves attachment deterministically.
 3. The UI consumes only normalized association data.
 4. JSDoc and PYDocs emit the same transport shape.
+
+## How extraction works
+
+The CLI reads a Python file or stdin and calls the same public API you can use from Python. The extractor parses the source with Python’s AST and returns `AssociationNode` records. The CLI writes those records as JSON to stdout.
+
+[![The CLI calls the Python API. The extractor parses the AST and returns association records that can be serialized as JSON.](docs/diagrams/extraction-flow/flow-dark.png)](docs/diagrams/extraction-flow/flow-dark.png)
+
+[Architecture](docs/architecture.md) · [Refresh with Projections](docs/diagrams/extraction-flow/README.md)
 
 ## Quick Start
 
