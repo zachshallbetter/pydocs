@@ -36,7 +36,8 @@ The CLI reads a Python file or stdin and calls the same public API you can use f
 
 ```bash
 python3.11 -m venv .venv
-.venv/bin/python -m pip install -e .
+. .venv/bin/activate
+python -m pip install -e .
 python -m pydocs extract path/to/file.py
 ```
 
